@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LMS-plugins</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f0e8;
+    --ink: #1b1916;
+    --muted: #5c574e;
+    --paper: #fbfaf6;
+    --rule: #ddd6c8;
+    --mark: #1d4a38;
+    --mark-soft: #e4f0ea;
+    --code: #efeae0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #121411;
+      --ink: #f3f0e8;
+      --muted: #b7b1a6;
+      --paper: #1c1f1a;
+      --rule: #34382f;
+      --mark: #9ed4b4;
+      --mark-soft: #1a2c22;
+      --code: #262922;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.05rem/1.6 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  }
+  a { color: var(--mark); }
+  a:hover { text-decoration-thickness: 2px; }
+  header, main, footer { width: min(54rem, calc(100% - 2.5rem)); margin-inline: auto; }
+  header { padding: 2.5rem 0 1.25rem; }
+  .kicker {
+    margin: 0 0 0.4rem;
+    color: var(--mark);
+    font: 0.78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; font-weight: 600; }
+  .lede { margin: 1rem 0 0; font-size: 1.15rem; }
+  nav { margin-top: 1.1rem; font: 0.95rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+  nav a { margin-right: 1rem; }
+  main { padding-bottom: 2rem; }
+  section {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 1.25rem 1.35rem 1.4rem;
+    margin: 1rem 0;
+  }
+  h2 { margin: 0 0 0.7rem; font-size: 1.45rem; line-height: 1.2; }
+  h3 { margin: 0; font-size: 1.12rem; line-height: 1.25; }
+  p { margin: 0.6rem 0; }
+  code {
+    font: 0.88em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    background: var(--code);
+    padding: 0.05em 0.3em;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+  }
+  .url {
+    display: block;
+    margin: 0.6rem 0 0.9rem;
+    padding: 0.7rem 0.8rem;
+    background: var(--mark-soft);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+    font: 0.86rem/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  .grid {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 0.3rem;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 0.9rem 1rem 1rem;
+  }
+  .card p { margin: 0.45rem 0 0; }
+  .ver {
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+    font: 0.82rem/1.35 ui-sans-serif, system-ui, sans-serif;
+  }
+  .links {
+    margin: 0.75rem 0 0;
+    font: 0.92rem/1.4 ui-sans-serif, system-ui, sans-serif;
+  }
+  .links a + a { margin-left: 0.9rem; }
+  .badge {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.08em 0.45em;
+    border-radius: 999px;
+    background: var(--mark-soft);
+    color: var(--mark);
+    font: 0.68rem/1.4 ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 0.15em;
+  }
+  footer {
+    padding: 0 0 2.5rem;
+    color: var(--muted);
+    font: 0.92rem/1.45 ui-sans-serif, system-ui, sans-serif;
+  }
+  @media (min-width: 44rem) {
+    .grid { grid-template-columns: 1fr 1fr; }
+    .card.wide { grid-column: 1 / -1; }
+  }
+  @media (max-width: 36rem) {
+    header, main, footer { width: min(54rem, calc(100% - 1.5rem)); }
+    section { padding: 1rem 0.95rem 1.1rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">Lyrion Music Server</p>
+  <h1>LMS-plugins</h1>
+  <p class="lede">Five plugins. One repository address.</p>
+  <nav>
+    <a href="#english">English</a>
+    <a href="#français">Français</a>
+    <a href="https://github.com/jsarcand/LMS-plugins">GitHub</a>
+  </nav>
+</header>
+<main>
+  <section id="english" lang="en">
+    <h2>English</h2>
+    <p>In Lyrion, open Settings → Plugins → additional repositories and add this address. The five plugins then appear in the list.</p>
+    <p class="url">https://raw.githubusercontent.com/jsarcand/LMS-plugins/main/repo.xml</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Wiim Integration</h3>
+        <p class="ver">WiimIntegration · 1.0.51</p>
+        <p>Full WiiM control in LMS: playback, presets, and DLNA redistribution to other Lyrion players.</p>
+        <p class="links"><a href="https://github.com/jsarcand/WiimIntegration">Repository</a><a href="https://jsarcand.github.io/WiimIntegration/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Bluetooth</h3>
+        <p class="ver">Bluetooth · 0.2.1</p>
+        <p>Registry of Bluetooth devices, their player and their drift. The bridge is told afterwards. Nothing starts playing.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-bluetooth">Repository</a><a href="https://jsarcand.github.io/LMS-bluetooth/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Link</h3>
+        <p class="ver">PlayerLink · 0.1.0</p>
+        <p>This player's screen, menus and remote control another player, which plays the audio.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-playerlink">Repository</a><a href="https://jsarcand.github.io/LMS-playerlink/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Automations</h3>
+        <p class="ver">Scenes · 0.2.1</p>
+        <p>Named automations for players, presets, A/B toggles, track triggers and the Extras menu.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-scenes">Repository</a><a href="https://jsarcand.github.io/LMS-scenes/">Description</a></p>
+      </article>
+      <article class="card wide">
+        <h3>Lyrion Intelligence <span class="badge">Early preview</span></h3>
+        <p class="ver">Intelligence · 0.1.0 · alpha</p>
+        <p>Sends a phrase from LyrPlay or the Bluetooth module to a Groq account, a Lyrion Companion on the network, or a local address.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-intelligence">Repository</a><a href="https://jsarcand.github.io/LMS-intelligence/">Description</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="français" lang="fr">
+    <h2>Français</h2>
+    <p>Dans Lyrion, ouvrir Réglages → Greffons → dépôts supplémentaires et ajouter cette adresse. Les cinq plugins apparaissent alors dans la liste.</p>
+    <p class="url">https://raw.githubusercontent.com/jsarcand/LMS-plugins/main/repo.xml</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Intégration WiiM</h3>
+        <p class="ver">WiimIntegration · 1.0.51</p>
+        <p>Contrôle complet des WiiM dans LMS : lecture, préréglages et redistribution DLNA vers d'autres platines Lyrion.</p>
+        <p class="links"><a href="https://github.com/jsarcand/WiimIntegration">Dépôt</a><a href="https://jsarcand.github.io/WiimIntegration/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Bluetooth</h3>
+        <p class="ver">Bluetooth · 0.2.1</p>
+        <p>Registre des dispositifs Bluetooth, de leur platine et du drift. Le bridge est prévenu ensuite. Rien ne se met à jouer.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-bluetooth">Dépôt</a><a href="https://jsarcand.github.io/LMS-bluetooth/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Liaison</h3>
+        <p class="ver">PlayerLink · 0.1.0</p>
+        <p>L'écran, les menus et l'infrarouge de ce lecteur commandent un autre lecteur, qui joue le son.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-playerlink">Dépôt</a><a href="https://jsarcand.github.io/LMS-playerlink/">Description</a></p>
+      </article>
+      <article class="card">
+        <h3>Automatisations</h3>
+        <p class="ver">Scenes · 0.2.1</p>
+        <p>Automatisations nommées pour les platines, les préréglages, les bascules A/B, les déclencheurs de titre et le menu Extras.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-scenes">Dépôt</a><a href="https://jsarcand.github.io/LMS-scenes/">Description</a></p>
+      </article>
+      <article class="card wide">
+        <h3>Lyrion Intelligence <span class="badge">Aperçu anticipé</span></h3>
+        <p class="ver">Intelligence · 0.1.0 · alpha</p>
+        <p>Envoie une phrase venue de LyrPlay ou du module Bluetooth vers un compte Groq, un Companion Lyrion sur le réseau, ou une adresse locale.</p>
+        <p class="links"><a href="https://github.com/jsarcand/LMS-intelligence">Dépôt</a><a href="https://jsarcand.github.io/LMS-intelligence/">Description</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>LMS-plugins · JS Arcand assisted by Grok · <a href="https://github.com/jsarcand/LMS-plugins">github.com/jsarcand/LMS-plugins</a></p>
+</footer>
+</body>
+</html>

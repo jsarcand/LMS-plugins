@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions>
+  <details>
+    <title lang="EN">JS Arcand — Lyrion Plugins</title>
+    <title lang="FR">JS Arcand — Plugins Lyrion</title>
+  </details>
+  <plugins>
+    <plugin name="WiimIntegration" version="1.0.51" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Wiim Integration</title>
+      <title lang="FR">Intégration WiiM</title>
+      <desc lang="EN">Full WiiM control in LMS: playback, presets, and DLNA redistribution to other Lyrion players.</desc>
+      <desc lang="FR">Contrôle complet des WiiM dans LMS : lecture, préréglages et redistribution DLNA vers d'autres platines Lyrion.</desc>
+      <changes lang="EN">1.0.51: While Spotify, Bluetooth, or AirPlay is playing, Lyrion follows the WiiM volume and does not write it back. The Lyrion slider still sets the level.</changes>
+      <changes lang="FR">1.0.51 : Pendant Spotify, Bluetooth ou AirPlay, Lyrion suit le volume du WiiM et ne le réécrit pas. Le curseur Lyrion règle encore le niveau.</changes>
+      <category>tools</category>
+      <creator>JS Arcand assisted by Grok</creator>
+      <email>info@jsarcand.com</email>
+      <link>https://github.com/jsarcand/WiimIntegration</link>
+      <url>https://github.com/jsarcand/WiimIntegration/releases/download/v1.0.51/WiimIntegration-1.0.51.zip</url>
+      <sha>1526d8296474a5b79c05f7726824e6c5621c49ff</sha>
+    </plugin>
+    <plugin name="Bluetooth" version="0.2.1" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Bluetooth</title>
+      <title lang="FR">Bluetooth</title>
+      <desc lang="EN">Registry of Bluetooth devices, their player and their drift. The bridge is told afterwards. Nothing starts playing.</desc>
+      <desc lang="FR">Registre des dispositifs Bluetooth, de leur platine et du drift. Le bridge est prévenu ensuite. Rien ne se met à jouer.</desc>
+      <changes lang="EN">0.2.1: Settings work on their own. A local headphone or speaker can be paired again. Voice audio can be sent to Lyrion Intelligence.</changes>
+      <changes lang="FR">0.2.1 : Réglages autonomes. Un casque ou une enceinte locale peut être réappairé. L'audio vocal peut être envoyé vers Lyrion Intelligence.</changes>
+      <category>hardware</category>
+      <creator>JS Arcand assisted by Grok</creator>
+      <email>info@jsarcand.com</email>
+      <link>https://github.com/jsarcand/LMS-bluetooth</link>
+      <url>https://github.com/jsarcand/LMS-bluetooth/releases/download/v0.2.1/Bluetooth-0.2.1.zip</url>
+      <sha>3b46e94cfcad3667929f1abf397f5bd41693d71f</sha>
+    </plugin>
+    <plugin name="PlayerLink" version="0.1.0" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Link</title>
+      <title lang="FR">Liaison</title>
+      <desc lang="EN">This player's screen, menus and remote control another player, which plays the audio.</desc>
+      <desc lang="FR">L'écran, les menus et l'infrarouge de ce lecteur commandent un autre lecteur, qui joue le son.</desc>
+      <changes lang="EN">0.1.0: First release.</changes>
+      <changes lang="FR">0.1.0 : Première publication.</changes>
+      <category>tools</category>
+      <creator>JS Arcand assisted by Grok</creator>
+      <email>info@jsarcand.com</email>
+      <link>https://github.com/jsarcand/LMS-playerlink</link>
+      <url>https://github.com/jsarcand/LMS-playerlink/releases/download/v0.1.0/PlayerLink-0.1.0.zip</url>
+      <sha>27ae094f6f256736a70f109972c17a9d0fb57bd5</sha>
+    </plugin>
+    <plugin name="Scenes" version="0.2.1" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Automations</title>
+      <title lang="FR">Automatisations</title>
+      <desc lang="EN">Named automations for players, presets, A/B toggles, track triggers and the Extras menu.</desc>
+      <desc lang="FR">Automatisations nommées pour les platines, les préréglages, les bascules A/B, les déclencheurs de titre et le menu Extras.</desc>
+      <changes lang="EN">0.2.1: Named automations, with steps, clocks, player and track triggers, and A/B toggles.</changes>
+      <changes lang="FR">0.2.1 : Automatisations nommées, avec étapes, horloges, déclencheurs de platine et de titre, et bascules A/B.</changes>
+      <category>tools</category>
+      <creator>JS Arcand assisted by Grok</creator>
+      <email>info@jsarcand.com</email>
+      <link>https://github.com/jsarcand/LMS-scenes</link>
+      <url>https://github.com/jsarcand/LMS-scenes/releases/download/v0.2.1/Scenes-0.2.1.zip</url>
+      <sha>f200d4bed4685d08848991bebfa6264ae96f42d1</sha>
+    </plugin>
+    <plugin name="Intelligence" version="0.1.0" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Lyrion Intelligence</title>
+      <title lang="FR">Lyrion Intelligence</title>
+      <desc lang="EN">Early preview. Sends a phrase from LyrPlay or the Bluetooth module to a Groq account, a Lyrion Companion on the network, or a local address.</desc>
+      <desc lang="FR">Aperçu anticipé. Envoie une phrase venue de LyrPlay ou du module Bluetooth vers un compte Groq, un Companion Lyrion sur le réseau, ou une adresse locale.</desc>
+      <changes lang="EN">0.1.0: Early preview / alpha. Groq voice integration works. Other providers and a Material / Sortable.js interface are planned.</changes>
+      <changes lang="FR">0.1.0 : Aperçu anticipé / alpha. L'intégration vocale Groq fonctionne. D'autres fournisseurs et une interface Material / Sortable.js sont prévus.</changes>
+      <category>tools</category>
+      <creator>JS Arcand assisted by Grok</creator>
+      <email>info@jsarcand.com</email>
+      <link>https://github.com/jsarcand/LMS-intelligence</link>
+      <url>https://github.com/jsarcand/LMS-intelligence/releases/download/v0.1.0/Intelligence-0.1.0.zip</url>
+      <sha>b94a1a3c00acdba8824e1fec039182d5814bf588</sha>
+    </plugin>
+  </plugins>
+</extensions>
